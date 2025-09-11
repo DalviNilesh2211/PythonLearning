@@ -48,3 +48,5 @@ for i in range(1, 101):
         total += i
 
 print("Sum of even numbers from 1 to 100 is:", total)
+
+https://www.youtube.com/watch?v=vwj89i2FmG0
