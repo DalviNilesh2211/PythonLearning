@@ -1,4 +1,4 @@
-fruits = ["apple", "banana", "mango","papaya"]
+fruits = ["apple", "banana", "mango","papaya","Guava"]
 
 for fruit in fruits:
     print("I like", fruit)
